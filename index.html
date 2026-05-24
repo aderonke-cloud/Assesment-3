@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Grade Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Student Grade Tracker</h1>
+        <form id="gradeForm">
+            <input type="text" id="studentName" placeholder="Student Name (e.g. Seyi Tinubu)" required>
+            <input type="number" id="studentGrade" placeholder="Grade (0-100)" min="0" max="100" required>
+            <button type="submit">Add Grade</button>
+        </form>
+<h2>Student List</h2>
+
+    <table>
+
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Grade</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+
+      <tbody id="studentList"></tbody>
+
+    </table>
+
+    <div class="average">
+      Average Grade:
+      <span id="averageGrade">0</span>
+    </div>
+
+    </div>
+<script src="script.js"></script>
+</body>
+</html>
